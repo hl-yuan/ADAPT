@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.venv/
+Datasets/
+*.mat
+logs/
+*.pt
+*.pth
+*.tex
+*.bib
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
+*.pdf
