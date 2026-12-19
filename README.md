@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://doi.org/10.1109/TPAMI.2026.3708904"><strong>Paper</strong></a> ·
   <a href="#results">Results</a> ·
-  <a href="https://pan.quark.cn/s/8d8c394501f7">Download datasets</a> ·
+  <a href="#datasets">Datasets</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#citation">Citation</a>
 </p>
@@ -59,11 +59,13 @@ Clustering accuracy (ACC, %, mean ± standard deviation) reported in the [paper]
 | YTF10 | 76.06 ± 4.28 | 76.78 ± 0.99 | 75.09 ± 6.78 | 73.60 ± 5.24 |
 | YTF20 | 71.30 ± 3.08 | 68.94 ± 3.67 | 67.95 ± 2.91 | 64.77 ± 1.98 |
 
-## 📦 Datasets
+## Datasets
 
-You can find these datasets used in the paper at [Quark](https://pan.quark.cn/s/8d8c394501f7).
+You can find the multi-view dataset collection from [PMIMC](https://github.com/hl-yuan/PMIMC) on [Quark](https://pan.quark.cn/s/8d8c394501f7). It covers only part of the ADAPT benchmarks. Check the file names and sample counts below before training.
 
-Create a `Datasets/` directory in the repository root, alongside `code/`. Extract the MATLAB files directly into it. For the quick start, you only need `Datasets/ALOI_10.mat`.
+- **Quick start.** Download [ALOI_10.mat](https://github.com/hl-yuan/DSVC/blob/main/Datasets/ALOI_10.mat) and save it as `Datasets/ALOI_10.mat` in the repository root. [LandUse_21.mat](https://github.com/hl-yuan/DSVC/blob/main/Datasets/LandUse_21.mat) is also available in the DSVC repository.
+- **Other benchmarks.** The [DSVC collection on Quark](https://pan.quark.cn/s/2d12ce7c83c0) lists Oxford4, NUS, ACM and YTF10 under `DATASET/MultiViewDataSet/`. Place the extracted files in `Datasets/`, alongside `code/`.
+- **Version check.** The public collections do not list a confirmed copy of `Aloideep3v.mat` or the YTF20 version used here. For YTF20, check that `X` is a 4 × 1 cell array with 63,896 samples per view. A matching file name alone does not identify the feature set.
 
 | Dataset | File | Samples | Views | Classes |
 |:---|:---|---:|---:|---:|
